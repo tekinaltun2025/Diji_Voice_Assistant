@@ -411,6 +411,12 @@ logger instead.
 
 ---
 
+## ⭐ Support the project
+
+If this project saved you time, a **star** helps other people find it. It takes one click, and it is the clearest signal I get that this is worth maintaining.
+
+[![GitHub stars](https://img.shields.io/github/stars/tekinaltun2025/Diji_Voice_Assistant?style=social)](https://github.com/tekinaltun2025/Diji_Voice_Assistant/stargazers)
+
 ## License
 
 [MIT](LICENSE) © 2026 Tekin Altun.
